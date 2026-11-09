@@ -292,6 +292,8 @@ ax.text(1300, legend_y + 27, "Base de Datos: PostgreSQL 18.1 (camadu_db) | Norma
 
 # Save PNG and SVG
 import os
+import utils.transport
+import utils.session
 os.makedirs("frontend/img", exist_ok=True)
 png_path = "frontend/img/diagrama_entidad_relacion.png"
 svg_path = "frontend/img/diagrama_entidad_relacion.svg"
